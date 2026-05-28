@@ -2,12 +2,6 @@ table 'Currency Exchange'
 	isHidden
 	lineageTag: 8198f828-0eb7-4963-a015-b16bf3f86bfd
 
-	measure 'Double Margin' = [Margin] * 2
-		formatString: #,0.###############\ "Kč";-#,0.###############\ "Kč";#,0.###############\ "Kč"
-		lineageTag: 4ec1b507-876b-4381-b2fc-f3e4d9ef6983
-
-		annotation PBI_FormatHint = {"currencyCulture":"cs-CZ"}
-
 	column Date
 		dataType: dateTime
 		isHidden
