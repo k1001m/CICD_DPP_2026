@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "600e50304b3c610932cc",
   "position": {
-    "x": 8,
-    "y": 8,
+    "x": 16,
+    "y": 16,
     "z": 0,
     "height": 608,
-    "width": 792
+    "width": 784
   },
   "visual": {
     "visualType": "pivotTable",
